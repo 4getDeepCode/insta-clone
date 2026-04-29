@@ -1,0 +1,338 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background: #fafafa;
+  color: #262626;
+}
+
+.layout {
+  display: flex;
+  max-width: 1250px;
+  margin: auto;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  padding: 25px;
+  border-right: 1px solid #ddd;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  background: white;
+}
+
+.logo {
+  width: 103px;
+  height: 29px;
+  top: 40px;
+  left: 24px;
+}
+
+.menu {
+  margin-top: 30px;
+  list-style: none;
+  width: 220px;
+  height: 448px;
+  top: 100px;
+  left: 12px;
+}
+
+.home {
+  font-weight: 700;
+  font-style: Bold;
+  line-height: 24px;
+}
+
+.menu li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.material-icons {
+  font-size: 24px;
+}
+
+/* Feed */
+
+.feed {
+  width: 630px;
+  padding: 20px;
+}
+
+/* Stories */
+
+.stories {
+  display: flex;
+  gap: 18px;
+  border-bottom: 1px solid #ddd;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+}
+
+.story {
+  text-align: center;
+  font-size: 12px;
+}
+
+.ring {
+  padding: 3px;
+  border-radius: 50%;
+  background: linear-gradient(
+    45deg,
+    #feda75,
+    #fa7e1e,
+    #d62976,
+    #962fbf,
+    #4f5bd5
+  );
+}
+
+.story img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 3px solid white;
+}
+
+.story p {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  text-align: center;
+  margin-top: 4px;
+}
+
+/* Post */
+
+.post {
+  background: white;
+  border: 1px solid #dbdbdb;
+  border-radius: 4px;
+  margin-bottom: 25px;
+  margin-left: 60px;
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-info img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.user-text {
+  display: flex;
+  gap: 4px;
+  font-size: 14px;
+}
+
+.time {
+  color: #8e8e8e;
+}
+
+.post-image {
+  width: 100%;
+  display: block;
+}
+
+.post-actions {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 12px;
+}
+
+.left-icons {
+  display: flex;
+  gap: 16px;
+}
+
+.likes {
+  padding: 0 12px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.caption {
+  padding: 4px 12px;
+  font-size: 14px;
+}
+
+.comments {
+  padding: 4px 12px;
+  color: #8e8e8e;
+  font-size: 13px;
+}
+
+.comment-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #efefef;
+  padding: 10px 12px;
+  margin-top: 10px;
+}
+
+.comment-input {
+  width: 100%;
+  border: none;
+  padding: 10px 12px;
+  outline: none;
+  font-size: 14px;
+  flex: 1;
+}
+
+.emoji {
+  color: #8e8e8e;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+/* Rightbar */
+
+.rightbar {
+  width: 320px;
+  padding: 20px;
+  font-size: 14px;
+}
+
+/* profile */
+
+.profile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.profile img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.profile-info {
+  flex: 1;
+  margin-left: 10px;
+}
+
+.name {
+  display: block;
+  color: #8e8e8e;
+  font-size: 13px;
+}
+
+.switch {
+  color: #0095f6;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+/* suggestion header */
+
+.suggestion-header {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+  color: #8e8e8e;
+  font-weight: 600;
+}
+
+.suggestion-header a {
+  font-size: 12px;
+  color: #262626;
+  text-decoration: none;
+}
+
+/* suggestions */
+
+.suggestion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 12px 0;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.username {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.subtext {
+  font-size: 12px;
+  color: #8e8e8e;
+}
+
+.follow {
+  color: #0095f6;
+  font-size: 12px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* footer */
+
+.footer {
+  margin-top: 30px;
+  font-size: 11px;
+  color: #c7c7c7;
+}
+
+.meta {
+  margin-top: 10px;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+  .feed {
+    margin: auto;
+  }
+}
+
+@media (max-width: 700px) {
+  .feed {
+    padding: 10px;
+  }
+
+  .post {
+    margin: 0;
+    border-radius: 0;
+  }
+
+  .stories {
+    overflow-x: auto;
+  }
+}
